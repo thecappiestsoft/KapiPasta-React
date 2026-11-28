@@ -1,7 +1,7 @@
 /* ===== Kapibara + sceny ===== */
 const HATS = {
   // mage: tall pointed hat with stars and a moon
-  mage: '<g transform="translate(66,-14)"><path d="M2 34 Q24 26 50 34 Q44 38 26 38 Q8 38 2 34 Z" fill="#3d2a8a"/><path d="M10 33 L30 -4 Q34 -8 34 0 L42 33 Z" fill="#5b3fc4"/><path d="M30 -4 Q38 -10 44 -2" stroke="#5b3fc4" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M12 30 Q26 26 41 30" stroke="#f5c542" stroke-width="2.4" fill="none"/><path d="M24 12 l1.4 3 3.2 .3 -2.4 2.1 .8 3.1 -3 -1.7 -2.8 1.7 .7 -3.1 -2.4 -2.1 3.2 -.3z" fill="#f5c542"/><circle cx="34" cy="22" r="1.6" fill="#fff6c2"/><path d="M18 22 a3.2 3.2 0 1 0 2.6 -4.6 a2.6 2.6 0 1 1 -2.6 4.6z" fill="#fff6c2"/></g>',
+  mage: '<g transform="translate(70,-5) rotate(6 26 34)"><path d="M2 34 Q24 26 50 34 Q44 38 26 38 Q8 38 2 34 Z" fill="#3d2a8a"/><path d="M10 33 L30 -4 Q34 -8 34 0 L42 33 Z" fill="#5b3fc4"/><path d="M30 -4 Q38 -10 44 -2" stroke="#5b3fc4" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M12 30 Q26 26 41 30" stroke="#f5c542" stroke-width="2.4" fill="none"/><path d="M24 12 l1.4 3 3.2 .3 -2.4 2.1 .8 3.1 -3 -1.7 -2.8 1.7 .7 -3.1 -2.4 -2.1 3.2 -.3z" fill="#f5c542"/><circle cx="34" cy="22" r="1.6" fill="#fff6c2"/><path d="M18 22 a3.2 3.2 0 1 0 2.6 -4.6 a2.6 2.6 0 1 1 -2.6 4.6z" fill="#fff6c2"/></g>',
   // rogue: dark green hood + a thin domino mask
   rogue: '<path d="M64 46 Q60 16 88 12 Q116 10 122 38 Q116 30 104 28 Q84 24 74 34 Q68 40 70 52 Z" fill="#2f4f3a"/><path d="M64 46 Q60 16 88 12 Q100 11 110 16 Q90 14 80 24 Q70 34 70 52 Z" fill="#23402d"/>',
   // cleric: golden halo
@@ -10,6 +10,7 @@ const HATS = {
 const ROGUE_MASK = '<path d="M84 37 Q96 33 112 35 Q117 36 118 40 Q113 42 108 41 Q102 45 95 44 Q88 43 84 41 Z" fill="#1d2b22"/><ellipse cx="95.5" cy="39.5" rx="4" ry="3" fill="#b98258"/>';
 const CLERIC_SYMBOL = '<path d="M73 50 Q76 64 88 68 Q98 70 104 64" stroke="#e0b23a" stroke-width="1.8" fill="none" stroke-dasharray="2.2 1.3" stroke-linecap="round"/><path d="M88 68 v3" stroke="#e0b23a" stroke-width="1.4"/><circle cx="88" cy="77" r="5.6" fill="#fff8dc" stroke="#e0b23a" stroke-width="1.4"/><path d="M88 73.4 v7.2 M84.4 77 h7.2" stroke="#e0b23a" stroke-width="1.6" stroke-linecap="round"/>';
 const MAGE_WAND = '<path d="M112 64 L126 50" stroke="#7a4f31" stroke-width="3" stroke-linecap="round"/><path d="M126.5 46 l1 2.2 2.4 .3 -1.8 1.6 .5 2.4 -2.1 -1.2 -2.1 1.2 .5 -2.4 -1.8 -1.6 2.4 -.3z" fill="#f5c542"/>';
+const EAR = '<ellipse cx="82" cy="27" rx="6.5" ry="5.5" fill="#7a4f31"/><ellipse cx="82" cy="28" rx="3.5" ry="3" fill="#5d3a22"/>';
 function capy(o = {}) {
   const mood = o.mood || 'happy', hat = o.hat === undefined ? (window.S ? S.theme : 'mage') : o.hat;
   const eye = mood === 'happy' ? '<path d="M92 39 q3 -4 6 0" stroke="#2b1a10" stroke-width="2.4" fill="none" stroke-linecap="round"/>'
@@ -24,13 +25,13 @@ function capy(o = {}) {
 <rect x="30" y="68" width="11" height="24" rx="5" fill="#8a5c3b"/><rect x="47" y="70" width="11" height="22" rx="5" fill="#7a4f31"/>
 <rect x="76" y="68" width="11" height="24" rx="5" fill="#8a5c3b"/><rect x="90" y="70" width="10" height="21" rx="5" fill="#7a4f31"/>
 <ellipse cx="60" cy="58" rx="45" ry="28" fill="#b98258"/><ellipse cx="55" cy="50" rx="30" ry="12" fill="#c8946a" opacity=".55"/>
-${hat === 'rogue' ? '<path d="M70 40 Q40 38 22 52 Q14 60 16 74 Q30 64 46 62 Q62 58 76 50 Z" fill="#2f4f3a" opacity=".92"/>' : ''}
+${hat === 'rogue' ? '<path d="M80 40 Q58 25 32 31 Q15 36 12 56 Q11 62 13 66 Q19 58 28 55 Q50 48 78 50 Z" fill="#2f4f3a"/><path d="M30 33 Q20 40 17 56 M48 30 Q36 38 32 52" stroke="#23402d" stroke-width="2" fill="none" stroke-linecap="round"/>' : ''}
 <ellipse cx="92" cy="46" rx="24" ry="20" fill="#b98258"/>
 <rect x="98" y="38" width="24" height="24" rx="11" fill="#a3714b"/>
-<ellipse cx="82" cy="27" rx="6.5" ry="5.5" fill="#7a4f31"/><ellipse cx="82" cy="28" rx="3.5" ry="3" fill="#5d3a22"/>
-${hat === 'rogue' ? HATS.rogue + ROGUE_MASK : ''}${eye}<ellipse cx="117" cy="46" rx="1.8" ry="2.8" fill="#3b2414"/><ellipse cx="111" cy="46" rx="1.4" ry="2.4" fill="#3b2414"/>
+
+${hat === 'rogue' ? HATS.rogue + ROGUE_MASK : ''}${hat === 'rogue' ? EAR : ''}${eye}<ellipse cx="117" cy="46" rx="1.8" ry="2.8" fill="#3b2414"/><ellipse cx="111" cy="46" rx="1.4" ry="2.4" fill="#3b2414"/>
 ${mouth}<circle cx="101" cy="54" r="4.5" fill="#ff8fa3" opacity=".45"/>${hat === 'cleric' ? CLERIC_SYMBOL : ''}${hat === 'mage' ? MAGE_WAND : ''}
-${hat === 'rogue' ? '' : HATS[hat] || ''}${item}</svg>`;
+${hat === 'rogue' ? '' : HATS[hat] || ''}${hat === 'rogue' ? '' : EAR}${item}</svg>`;
 }
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
