@@ -613,3 +613,5 @@ textarea.w-input{resize:none}
 .httpx{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.hreq,.hres{border:1px solid var(--line);border-radius:8px;padding:6px 8px;background:var(--editor);font-size:12.5px;min-width:150px}.hreq b{color:#ff6c37}.harr{font-size:22px}
 .hreq pre,.hres pre{margin:4px 0 0;font-size:12px;white-space:pre-wrap}.hres b.st2{color:#2e9e5b}.hres b.st4{color:#d97706}.hres b.st5{color:#d14343}.hres b.st3{color:#2d7fd3}
 .tb-logo .lg svg{display:block}.tb-logo .lg{background:#20232a!important}
+
+.chip.ttimer{font-variant-numeric:tabular-nums}.chip.ttimer.paused{opacity:.55}
