@@ -192,7 +192,7 @@ export default function App() {
     </div>
   );
 }`, 'Header.jsx': c`export default function Header() {
-  return <h1>🦫 KapiPasta React</h1>;
+  return <h1>🦫 KapiPasta - React</h1>;
 }` }, T('main.jsx renderuje App w #root, a App używa komponentu Header.', 'main.jsx renders App in #root, and App uses the Header component.'), { scene: { s: 'tree', root: ['App', null, [['Header', null, []], ['p', null, []]]], cap: T('Drzewo komponentów: App zawiera Header i akapit.', 'The component tree: App contains Header and a paragraph.') } }),
       ],
       tasks: [

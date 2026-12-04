@@ -563,7 +563,7 @@ textarea.w-input{resize:none}
 .skills td.wrap{white-space:normal;min-width:260px}
 .cin{color:#e5c07b}.term .cin{color:var(--warn)}
 
-/* ===== KapiPasta React: syntax extras ===== */
+/* ===== KapiPasta - React: syntax extras ===== */
 .code .xt,.ed-hl .xt{color:var(--c-xt)}.code .xa{color:var(--c-xa)}
 .opts.mono .opt{align-items:flex-start}.opts.mono .opt pre{margin:0;font-family:'JetBrains Mono',monospace;font-size:12.5px;white-space:pre-wrap;text-align:left}
 /* live browser preview */
