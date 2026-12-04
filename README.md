@@ -1,4 +1,4 @@
-# KapiPasta React ⚛🦫
+# KapiPasta - React ⚛🦫
 
 Aplikacja do nauki **Reacta i całego stosu MERN** z grywalizacją i kapibarą Kapi – pod egzamin zawodowy **INF.04** (i dalej). Wygląda jak IDE – do wyboru **Visual Studio** albo **Visual Studio Code** – ma **15 działów, 50 lekcji i 600 zadań** (PL + EN). Kod uczniów uruchamia się naprawdę, w przeglądarce, przez własny silnik **KapiReact**: Node.js, React 19, Express, MongoDB/Mongoose, Next.js (App Router), TypeScript i Sanity CMS.
 
